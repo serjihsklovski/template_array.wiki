@@ -6,6 +6,8 @@
     ``` C
     void push_back(Array(T) self, T value)
     ```
+    Subscription:
+    Puts new element `value` at the end of array. If size equals to capacity, memory reallocates by using method `reserve`. Size increses by one.
 
 * ### **pop_back**
 

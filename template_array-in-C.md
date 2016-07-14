@@ -83,3 +83,10 @@
     ``` C
     Array(T) copy(Array(T) self)
     ```
+
+* ### **swap**
+
+    Definition:
+    ``` C
+    void swap(Array(T) self, int index_1, int index_2) throws_(INDEX_IS_OUT_OF_RANGE)
+    ```

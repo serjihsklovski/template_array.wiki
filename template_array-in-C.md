@@ -76,3 +76,10 @@
     ``` C
     void clear(Array(T) self)
     ```
+
+* ### **copy**
+
+    Definition:
+    ``` C
+    Array(T) copy(Array(T) self)
+    ```
